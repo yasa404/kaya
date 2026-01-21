@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="ku" dir="rtl">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Kaya Menu</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="top">
+    <div class="topInner">
+      <div class="brand">
+        <div class="logoBubble">K</div>
+        <div class="brandText">
+          <div class="title">Kaya</div>
+          <div class="subtitle" id="subtitle">مێنیو • Kaya Menu</div>
+        </div>
+      </div>
+
+      <div class="actions">
+        <div class="lang">
+          <button class="btn" id="btnKu" aria-pressed="true">کوردی</button>
+          <button class="btn" id="btnEn" aria-pressed="false">English</button>
+        </div>
+      </div>
+    </div>
+
+    <div class="searchRow">
+      <input id="search" class="search" type="search" placeholder="گەڕان / Search..." />
+    </div>
+
+    <nav class="chips" id="chips"></nav>
+  </header>
+
+  <main class="wrap" id="app"></main>
+
+  <footer class="foot">
+    <div id="footText">ماڵی کایە هەموو کاتێک کراوەیە • We’re open</div>
+    <div class="tiny">Sky blue & white • Kurdish + English • Web Menu</div>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>

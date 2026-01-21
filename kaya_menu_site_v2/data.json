@@ -1,0 +1,641 @@
+{
+  "meta": {
+    "restaurant": "Kaya Fastfood",
+    "currency_ku": "دینار",
+    "currency_en": "IQD"
+  },
+  "sections": [
+    {
+      "id": "breakfast",
+      "name": {
+        "ku": "ژەمی بەیانی",
+        "en": "Breakfast"
+      },
+      "image": "assets/img/breakfast.png",
+      "items": [
+        {
+          "name": {
+            "ku": "یەک کەس",
+            "en": "1 person set"
+          },
+          "price": 6000,
+          "image": "assets/img/breakfast.png"
+        },
+        {
+          "name": {
+            "ku": "دوو کەس",
+            "en": "2 persons set"
+          },
+          "price": 10000,
+          "image": "assets/img/breakfast.png"
+        },
+        {
+          "name": {
+            "ku": "سێ کەس",
+            "en": "3 persons set"
+          },
+          "price": 15000,
+          "image": "assets/img/breakfast.png"
+        },
+        {
+          "name": {
+            "ku": "چوار کەس",
+            "en": "4 persons set"
+          },
+          "price": 20000,
+          "image": "assets/img/breakfast.png"
+        }
+      ]
+    },
+    {
+      "id": "salads",
+      "name": {
+        "ku": "زەلاتە",
+        "en": "Salads"
+      },
+      "image": "assets/img/salads.png",
+      "items": [
+        {
+          "name": {
+            "ku": "زەلاتەی سیزەر",
+            "en": "Caesar salad"
+          },
+          "price": 5000,
+          "image": "assets/img/salads.png"
+        },
+        {
+          "name": {
+            "ku": "زەلاتەی یۆنانی",
+            "en": "Greek salad"
+          },
+          "price": 4000,
+          "image": "assets/img/salads.png"
+        },
+        {
+          "name": {
+            "ku": "تبولە",
+            "en": "Tabbouleh"
+          },
+          "price": 4000,
+          "image": "assets/img/salads.png"
+        },
+        {
+          "name": {
+            "ku": "فەتووش",
+            "en": "Fattoush"
+          },
+          "price": 3000,
+          "image": "assets/img/salads.png"
+        },
+        {
+          "name": {
+            "ku": "مقەبیلات (بچووک)",
+            "en": "Mixed appetizers (small)"
+          },
+          "price": 3000,
+          "image": "assets/img/salads.png"
+        },
+        {
+          "name": {
+            "ku": "مقەبیلات (گەورە)",
+            "en": "Mixed appetizers (large)"
+          },
+          "price": 4000,
+          "image": "assets/img/salads.png"
+        }
+      ]
+    },
+    {
+      "id": "pizza",
+      "name": {
+        "ku": "پیتزا",
+        "en": "Pizza"
+      },
+      "image": "assets/img/pizza.png",
+      "items": [
+        {
+          "name": {
+            "ku": "پیتزای گۆشت",
+            "en": "Meat pizza"
+          },
+          "prices": {
+            "medium": 6000,
+            "large": 8000
+          },
+          "image": "assets/img/pizza.png"
+        },
+        {
+          "name": {
+            "ku": "پیتزای پێپەرۆنی",
+            "en": "Pepperoni pizza"
+          },
+          "prices": {
+            "medium": 5000,
+            "large": 6500
+          },
+          "image": "assets/img/pizza.png"
+        },
+        {
+          "name": {
+            "ku": "پیتزای مریشک",
+            "en": "Chicken pizza"
+          },
+          "prices": {
+            "medium": 5000,
+            "large": 7000
+          },
+          "image": "assets/img/pizza.png"
+        },
+        {
+          "name": {
+            "ku": "پیتزای مارگەرێتا",
+            "en": "Margherita pizza"
+          },
+          "prices": {
+            "medium": 4500,
+            "large": 5500
+          },
+          "image": "assets/img/pizza.png"
+        },
+        {
+          "name": {
+            "ku": "پیتزای کاڵزۆنی",
+            "en": "Calzone pizza"
+          },
+          "price": 7000,
+          "note": {
+            "ku": "(تاکە)",
+            "en": "(single size)"
+          },
+          "image": "assets/img/pizza.png"
+        },
+        {
+          "name": {
+            "ku": "پیتزای باربەکیو سۆس",
+            "en": "BBQ sauce pizza"
+          },
+          "price": 7500,
+          "note": {
+            "ku": "(تاکە)",
+            "en": "(single size)"
+          },
+          "image": "assets/img/pizza.png"
+        },
+        {
+          "name": {
+            "ku": "پیتزای سەوزەوات",
+            "en": "Vegetable pizza"
+          },
+          "prices": {
+            "medium": 4500,
+            "large": 6000
+          },
+          "image": "assets/img/pizza.png"
+        },
+        {
+          "name": {
+            "ku": "پیتزای مشەکەل",
+            "en": "Mixed pizza"
+          },
+          "prices": {
+            "medium": 6000,
+            "large": 8000
+          },
+          "image": "assets/img/pizza.png"
+        }
+      ],
+      "subnote": {
+        "ku": "قەبارەکان: مامناوەند / گەورە",
+        "en": "Sizes: Medium / Large"
+      }
+    },
+    {
+      "id": "burgers",
+      "name": {
+        "ku": "بەرگر",
+        "en": "Burgers"
+      },
+      "image": "assets/img/burgers.png",
+      "items": [
+        {
+          "name": {
+            "ku": "بەرگری گۆشت + کۆلا + فینگر",
+            "en": "Beef burger + cola + fries fingers"
+          },
+          "price": 5000,
+          "image": "assets/img/burgers.png"
+        },
+        {
+          "name": {
+            "ku": "بەرگری مریشک + کۆلا + فینگر",
+            "en": "Chicken burger + cola + fries fingers"
+          },
+          "price": 4000,
+          "image": "assets/img/burgers.png"
+        },
+        {
+          "name": {
+            "ku": "کریسپی چیکن بەرگر + کۆلا + فینگر",
+            "en": "Crispy chicken burger + cola + fries fingers"
+          },
+          "price": 5000,
+          "image": "assets/img/burgers.png"
+        },
+        {
+          "name": {
+            "ku": "چیز بەرگر بە سۆسی باربکیو + کۆلا + فینگر",
+            "en": "Cheese burger (BBQ sauce) + cola + fries fingers"
+          },
+          "price": 5500,
+          "image": "assets/img/burgers.png"
+        },
+        {
+          "name": {
+            "ku": "+ پەنیر (زیادکراو)",
+            "en": "+ extra cheese"
+          },
+          "price": 500,
+          "image": "assets/img/burgers.png"
+        }
+      ]
+    },
+    {
+      "id": "sandwiches",
+      "name": {
+        "ku": "ساندویشەکان",
+        "en": "Sandwiches & Wraps"
+      },
+      "image": "assets/img/sandwiches.png",
+      "items": [
+        {
+          "name": {
+            "ku": "فاهیتای مریشک",
+            "en": "Chicken fajita (plate)"
+          },
+          "price": 6000,
+          "image": "assets/img/sandwiches.png"
+        },
+        {
+          "name": {
+            "ku": "فاهیتای گۆشت",
+            "en": "Beef fajita (plate)"
+          },
+          "price": 8000,
+          "image": "assets/img/sandwiches.png"
+        },
+        {
+          "name": {
+            "ku": "ساندویش فاهیتای مریشک",
+            "en": "Chicken fajita sandwich"
+          },
+          "price": 4000,
+          "image": "assets/img/sandwiches.png"
+        },
+        {
+          "name": {
+            "ku": "ساندویش فاهیتای گۆشت",
+            "en": "Beef fajita sandwich"
+          },
+          "price": 4500,
+          "image": "assets/img/sandwiches.png"
+        },
+        {
+          "name": {
+            "ku": "تویستەر",
+            "en": "Twister wrap"
+          },
+          "price": 5000,
+          "image": "assets/img/sandwiches.png"
+        },
+        {
+          "name": {
+            "ku": "تویستەری بە پەنیر",
+            "en": "Twister wrap with cheese"
+          },
+          "price": 5500,
+          "image": "assets/img/sandwiches.png"
+        }
+      ]
+    },
+    {
+      "id": "steak",
+      "name": {
+        "ku": "ستیک",
+        "en": "Steak"
+      },
+      "image": "assets/img/steak.png",
+      "items": [
+        {
+          "name": {
+            "ku": "ستەیکی مریشک",
+            "en": "Chicken steak"
+          },
+          "price": 8000,
+          "image": "assets/img/steak.png"
+        },
+        {
+          "name": {
+            "ku": "ستەیکی مریشک بە سۆسی قارچک",
+            "en": "Chicken steak with mushroom sauce"
+          },
+          "price": 9500,
+          "image": "assets/img/steak.png"
+        },
+        {
+          "name": {
+            "ku": "ژەمی دایت",
+            "en": "Diet meal"
+          },
+          "price": 7000,
+          "image": "assets/img/steak.png"
+        }
+      ]
+    },
+    {
+      "id": "drinks",
+      "name": {
+        "ku": "خواردنەوەکان",
+        "en": "Drinks"
+      },
+      "image": "assets/img/drinks.png",
+      "items": [
+        {
+          "name": {
+            "ku": "ئاو",
+            "en": "Water"
+          },
+          "price": 250,
+          "image": "assets/img/drinks.png"
+        },
+        {
+          "name": {
+            "ku": "ماستاو",
+            "en": "Yogurt drink"
+          },
+          "price": 750,
+          "image": "assets/img/drinks.png"
+        },
+        {
+          "name": {
+            "ku": "کۆلا",
+            "en": "Cola"
+          },
+          "price": 750,
+          "image": "assets/img/drinks.png"
+        }
+      ]
+    },
+    {
+      "id": "fries",
+      "name": {
+        "ku": "پەتاتە",
+        "en": "Fries"
+      },
+      "image": "assets/img/fries.png",
+      "items": [
+        {
+          "name": {
+            "ku": "فینگەر",
+            "en": "Fries fingers"
+          },
+          "price": 2000,
+          "image": "assets/img/fries.png"
+        },
+        {
+          "name": {
+            "ku": "فینگەر بە پەنیر",
+            "en": "Cheesy fries fingers"
+          },
+          "price": 4000,
+          "image": "assets/img/fries.png"
+        }
+      ]
+    },
+    {
+      "id": "pasta",
+      "name": {
+        "ku": "پاستا",
+        "en": "Pasta"
+      },
+      "image": "assets/img/pasta.png",
+      "items": [
+        {
+          "name": {
+            "ku": "پاستای سپی",
+            "en": "White pasta"
+          },
+          "price": 6000,
+          "image": "assets/img/pasta.png"
+        },
+        {
+          "name": {
+            "ku": "پاستای سوور",
+            "en": "Red pasta"
+          },
+          "price": 5000,
+          "image": "assets/img/pasta.png"
+        },
+        {
+          "name": {
+            "ku": "پاستای پێنی ئەرەبیاتە",
+            "en": "Penne Arrabbiata"
+          },
+          "price": 4500,
+          "image": "assets/img/pasta.png"
+        },
+        {
+          "name": {
+            "ku": "سپاگێتی بۆڵۆنێز",
+            "en": "Spaghetti Bolognese"
+          },
+          "price": 4000,
+          "image": "assets/img/pasta.png"
+        },
+        {
+          "name": {
+            "ku": "ئەلفرێدۆ پاستا",
+            "en": "Alfredo pasta"
+          },
+          "price": 7500,
+          "image": "assets/img/pasta.png"
+        },
+        {
+          "name": {
+            "ku": "پاستای فڕن",
+            "en": "Baked pasta"
+          },
+          "price": 7000,
+          "image": "assets/img/pasta.png"
+        }
+      ]
+    },
+    {
+      "id": "chicken",
+      "name": {
+        "ku": "مریشک",
+        "en": "Chicken"
+      },
+      "image": "assets/img/chicken.png",
+      "items": [
+        {
+          "name": {
+            "ku": "کریسپی مریشک",
+            "en": "Crispy chicken"
+          },
+          "price": 7500,
+          "image": "assets/img/chicken.png"
+        },
+        {
+          "name": {
+            "ku": "چیکن کاری",
+            "en": "Chicken curry"
+          },
+          "price": 7500,
+          "image": "assets/img/chicken.png"
+        },
+        {
+          "name": {
+            "ku": "چیکن ڕیزۆ",
+            "en": "Chicken Rizo"
+          },
+          "price": 5000,
+          "image": "assets/img/chicken.png"
+        },
+        {
+          "name": {
+            "ku": "بۆفالۆی مریشک بە سۆس",
+            "en": "Buffalo chicken with sauce"
+          },
+          "price": 7000,
+          "image": "assets/img/chicken.png"
+        }
+      ]
+    },
+    {
+      "id": "soups",
+      "name": {
+        "ku": "سوپەکان",
+        "en": "Soups & More"
+      },
+      "image": "assets/img/soups.png",
+      "items": [
+        {
+          "name": {
+            "ku": "سوپی مریشک",
+            "en": "Chicken soup"
+          },
+          "price": 3500,
+          "image": "assets/img/soups.png"
+        },
+        {
+          "name": {
+            "ku": "سوپی قارچک",
+            "en": "Mushroom soup"
+          },
+          "price": 3000,
+          "image": "assets/img/soups.png"
+        },
+        {
+          "name": {
+            "ku": "سترۆگانۆف گۆشت",
+            "en": "Beef stroganoff"
+          },
+          "price": 8000,
+          "image": "assets/img/soups.png"
+        },
+        {
+          "name": {
+            "ku": "بۆرەکی مریشک",
+            "en": "Chicken borek"
+          },
+          "price": 4000,
+          "image": "assets/img/soups.png"
+        }
+      ]
+    },
+    {
+      "id": "sauces",
+      "name": {
+        "ku": "سۆسەکان",
+        "en": "Sauces"
+      },
+      "image": "assets/img/sauces.png",
+      "items": [
+        {
+          "name": {
+            "ku": "چیلی سۆس",
+            "en": "Chili sauce"
+          },
+          "price": 1000,
+          "image": "assets/img/sauces.png"
+        },
+        {
+          "name": {
+            "ku": "هەنی سۆس",
+            "en": "Honey sauce"
+          },
+          "price": 1000,
+          "image": "assets/img/sauces.png"
+        },
+        {
+          "name": {
+            "ku": "سومیە سۆس",
+            "en": "Soumie sauce"
+          },
+          "price": 1000,
+          "image": "assets/img/sauces.png"
+        },
+        {
+          "name": {
+            "ku": "باربکیو سۆس",
+            "en": "BBQ sauce"
+          },
+          "price": 1000,
+          "image": "assets/img/sauces.png"
+        },
+        {
+          "name": {
+            "ku": "کۆکتێل سۆس",
+            "en": "Cocktail sauce"
+          },
+          "price": 1000,
+          "image": "assets/img/sauces.png"
+        }
+      ]
+    },
+    {
+      "id": "family-pizza",
+      "name": {
+        "ku": "پیتزای فامیلی",
+        "en": "Family Pizza"
+      },
+      "image": "assets/img/family_pizza.png",
+      "items": [
+        {
+          "name": {
+            "ku": "پیتزای فامیلی مریشک",
+            "en": "Family chicken pizza"
+          },
+          "price": 13000,
+          "image": "assets/img/family_pizza.png"
+        },
+        {
+          "name": {
+            "ku": "پیتزای فامیلی گۆشت",
+            "en": "Family meat pizza"
+          },
+          "price": 16000,
+          "image": "assets/img/family_pizza.png"
+        },
+        {
+          "name": {
+            "ku": "پیتزای فامیلی مشەکەل",
+            "en": "Family mixed pizza"
+          },
+          "price": 15000,
+          "image": "assets/img/family_pizza.png"
+        }
+      ]
+    }
+  ]
+}
